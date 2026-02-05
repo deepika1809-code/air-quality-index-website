@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GreenAI — Air Quality Index Checker</title>
+<link rel="stylesheet" href="ai.css">
+<style>
+body{
+  font-family:Arial,sans-serif;background:#e8ffe8;text-align:center;
+  padding:40px;color:#222;
+}
+h1{color:#2e8b57;}
+input{
+  padding:10px;font-size:16px;width:200px;margin:10px;
+  border:2px solid #2e8b57;border-radius:8px;outline:none;
+}
+button{
+  background:#2e8b57;color:white;padding:10px 20px;border:none;
+  border-radius:8px;font-size:16px;cursor:pointer;
+}
+button:hover{background:#256b46;}
+.result{margin-top:20px;font-size:20px;font-weight:bold;}
+.good{color:green;}
+.moderate{color:orange;}
+.poor{color:red;}
+footer{margin-top:40px;color:#2e8b57;}
+</style>
+</head>
+<body>
+  <nav>
+     <ul>
+      <li><a href="home.html" class="active">Home</a></li>
+      <li><a href="info.html">About</a></li>
+      <li><a href="quality.html">Air Quality</a></li>
+      <li><a href="applications.html">Applications</a></li>
+      <li><a href="galleryai.html">Gallery</a></li>
+    </ul>
+  </nav>
+  <h1>🌿 GreenAI — Air Quality Index Checker</h1>
+  <p>Enter the pollutant levels to estimate overall Air Quality Index (AQI):</p>
+  <input type="number" id="pm25" placeholder="PM2.5 (µg/m³)">
+  <input type="number" id="pm10" placeholder="PM10 (µg/m³)">
+  <input type="number" id="co" placeholder="CO (ppm)">
+  <br>
+  <button onclick="checkAQI()">Check Air Quality</button>
+  <div id="result" class="result"></div>
+  <script>
+    function checkAQI() {
+      const pm25 = parseFloat(document.getElementById('pm25').value);
+      const pm10 = parseFloat(document.getElementById('pm10').value);
+      const co = parseFloat(document.getElementById('co').value);
+      const result = document.getElementById('result');
+      if (isNaN(pm25) || isNaN(pm10) || isNaN(co)) {
+        result.textContent = "⚠️ Please enter all values!";
+        result.className = "result";
+        return;
+      }
+      let aqi = (pm25 * 0.5) + (pm10 * 0.3) + (co * 10);
+      if (aqi <= 50) {
+        result.textContent = `✅ AQI ${aqi.toFixed(1)} — Good Air Quality`;
+        result.className = "result good";
+      } 
+      else if (aqi <= 100) {
+        result.textContent = `⚠️ AQI ${aqi.toFixed(1)} — Moderate Air Quality`;
+        result.className = "result moderate";
+      } 
+      else {
+        result.textContent = `❌ AQI ${aqi.toFixed(1)} — Poor Air Quality`;
+        result.className = "result poor";
+      }
+    }
+  </script>
+  <footer>© 2025 GreenAI — Smarter Planet, Cleaner Future 🌎</footer>
+</body>
+</html>

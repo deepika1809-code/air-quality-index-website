@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenAI — Smarter Planet with Artificial Intelligence</title>
+  <link rel="stylesheet" href="ai.css">
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: linear-gradient(to bottom right, #e8f9ee, #f5fff8);
+      color: #2f4f4f;
+      overflow-x: hidden;
+    }
+    .leaf {
+      position: fixed;
+      top: -50px;
+      font-size: 24px;
+      color: #2e8b57;
+      animation: fall 8s linear infinite;
+      opacity: 0.8;
+    }
+    .leaf:nth-child(1) { left: 10%; animation-delay: 0s; }
+    .leaf:nth-child(2) { left: 30%; animation-delay: 2s; }
+    .leaf:nth-child(3) { left: 50%; animation-delay: 4s; }
+    .leaf:nth-child(4) { left: 70%; animation-delay: 1s; }
+    .leaf:nth-child(5) { left: 90%; animation-delay: 3s; }
+    @keyframes fall {
+      0% { transform: translateY(-50px) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+    }
+    header {
+      background: linear-gradient(to right, #8bdaae, #3cb371);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    header h1 {
+      font-size: 34px;
+      margin: 0;
+    }
+    header p {
+      font-size: 17px;
+      margin-top: 10px;
+      color: #e9ffe9;
+    }
+    header::after {
+      content: "🌍";
+      position: absolute;
+      font-size: 150px;
+      right: 40px;
+      top: 20px;
+      opacity: 0.15;
+      animation: glow 4s ease-in-out infinite alternate;
+    }
+    @keyframes glow {
+      0% { text-shadow: 0 0 10px #90ee90, 0 0 20px #90ee90; opacity: 0.2; }
+      100% { text-shadow: 0 0 20px #ffffff, 0 0 40px #bdfcc9; opacity: 0.5; }
+    }
+    section {
+      background: rgba(143, 241, 167, 0.9);
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    }
+    h2 {
+      color: #228b22;
+      border-left: 5px solid #90ee90;
+      padding-left: 10px;
+    }
+    ul {
+      list-style-type: "🍃 ";
+      padding-left: 25px;
+      line-height: 1.7;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+      background-color: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    th, td {
+      border: 1px solid #c8e6c9;
+      text-align: left;
+      padding: 10px;
+    }
+    th {
+      background-color: #a5d6a7;
+      color: #1b5e20;
+    }
+    tr:nth-child(even) {
+      background-color: #f1f8e9;
+    }
+    footer {
+      text-align: center;
+      background: #2e8b57;
+      color: white;
+      padding: 20px;
+      font-size: 15px;
+      margin-top: 40px;
+    }
+    footer span {
+      color: #c0ffc0;
+    }
+  </style>
+</head>
+<body>
+  <div class="leaf">🍃</div>
+  <div class="leaf">🌿</div>
+  <div class="leaf">🍃</div>
+  <div class="leaf">🌱</div>
+  <div class="leaf">🍂</div>
+  <header>
+    <h1>🌍 GreenAI — Smarter Planet with Artificial Intelligence 🤖</h1>
+    <nav>
+        <a href="home.html">HOME</a>
+        <a href="info.html">ABOUT</a>
+        <a href="quality.html">AIR QUALITY</a>
+        <a href="applications.html">APPLICATIONS</a>
+        <a href="galleryai.html">GALLERY</a>
+    </nav>
+    <p>To monitor, predict, and reduce pollution, manage energy use, and support eco-friendly habits.</p>
+  </header>
+  <section>
+    <h2>Introduction</h2>
+    <p>
+      <strong>GreenAI</strong> combines Artificial Intelligence (AI) and environmental awareness to build a sustainable future.
+      It enables intelligent systems that monitor nature, predict environmental changes, and promote eco-friendly innovations.
+    </p>
+    <h2>Key Goals of GreenAI</h2>
+    <ul>
+      <li><strong>Monitor Environmental Changes:</strong> Use AI to observe pollution and energy consumption in real-time.</li>
+      <li><strong>Predict Future Patterns:</strong> Forecast climate and pollution trends using AI models.</li>
+      <li><strong>Reduce Pollution:</strong> Help industries and cities adopt cleaner technologies.</li>
+      <li><strong>Manage Energy Use:</strong> Enable smart grids and renewable power solutions.</li>
+      <li><strong>Encourage Eco-friendly Habits:</strong> Inspire individuals and communities to live sustainably.</li>
+    </ul>
+    <h2>Applications of GreenAI</h2>
+    <table>
+      <tr>
+        <th>Sector</th>
+        <th>AI Application</th>
+        <th>Environmental Impact</th>
+      </tr>
+      <tr>
+        <td>Agriculture</td>
+        <td>Smart irrigation and soil monitoring</td>
+        <td>Conserves water and increases crop efficiency</td>
+      </tr>
+      <tr>
+        <td>Energy</td>
+        <td>Predictive energy grid management</td>
+        <td>Reduces power wastage and enhances reliability</td>
+      </tr>
+      <tr>
+        <td>Transportation</td>
+        <td>AI-based traffic optimization</td>
+        <td>Decreases congestion and fuel emissions</td>
+      </tr>
+      <tr>
+        <td>Manufacturing</td>
+        <td>Smart automation and waste control</td>
+        <td>Minimizes industrial pollution</td>
+      </tr>
+      <tr>
+        <td>Climate Research</td>
+        <td>AI-driven forecasting and modeling</td>
+        <td>Improves environmental protection planning</td>
+      </tr>
+    </table>
+  </section>
+  <footer>
+    © 2025 <span>GreenAI Initiative</span> — Building a Smarter, Greener Planet 🌏
+  </footer>
+</body>
+</html>
